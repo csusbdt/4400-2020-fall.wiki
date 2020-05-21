@@ -22,7 +22,7 @@ Office hours        : by appointment
 1) _Prototype._ Create an initial runnable prototype of your game (can be a _hello world_ program) with the tools you have chosen.
 1) _Continue._ Continue to build out your game incrementally, with each increment resulting in a runnable program.
 
-__Grade Calculation__
+## Grade Calculation
 
 |        Criteria          | Letter Grade |
 |--------------------------|:------------:|
@@ -32,7 +32,7 @@ __Grade Calculation__
 | Tools doc                | B            |
 | Runnable prototype       | A            |
 
-__Progress Reports__
+## Progress Reports
 
 Send me an email once per week that briefly describes your progress.
 _Include link to remote git repository._
@@ -60,7 +60,7 @@ Progress report email deadlines are as follows.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to repository in every email.
 
-__Academic Integrity__
+## Academic Integrity
 
 Misrepresentation of your work will lead to a failing grade.
 Do not report work that you did not do.
