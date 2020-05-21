@@ -2,7 +2,6 @@
 Course              : CSE 4400 Game Design
 Quarter             : Fall 2020
 Prerequisites       : CSE 2020
-Mode of instruction : asynchronous
 Instructor          : "David Turner" <dturner@csusb.edu>
 Office              : JB 340
 Office hours        : by appointment
