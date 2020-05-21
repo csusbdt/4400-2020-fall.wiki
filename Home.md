@@ -14,16 +14,16 @@ __Grade Calculation__
 
 |        Criteria          | Letter Grade |
 |--------------------------|:------------:|
-| no repo with experiments | F            |
-| HTML/CSS experiments     | D            |
-| Firebase-hosted website  | C            |
-| Firebase code working    | B            |
-| all assignments complete | A            |
+| no repo with docs        | F            |
+| design doc               | D            |
+| UI and AI docs           | C            |
+| Tools doc                | B            |
+| Runnable prototype       | A            |
 
 __Progress Reports__
 
 Send me an email once per week that briefly describes your progress.
-_Include links to project repositories, research notes and any working prototypes that you develop._
+_Include link to remote git repository._
 Progress report email deadlines are as follows.
 
 | Email              |  Deadline  |
@@ -47,7 +47,6 @@ Progress report email deadlines are as follows.
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to repository in every email.
-* After completing the Firebase hosting assignment, also include link to deployed Web app in every email.
 
 __Academic Integrity__
 
