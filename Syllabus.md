@@ -20,7 +20,7 @@ Office hours        : by appointment
 1) _AI Doc._ Write a document that provides a detailed explanation of how the AI works in your game. If you have the expertise, create one or more prototypes to illustrate the AI.
 1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools you would use.
 1) _Prototype._ Create an initial runnable prototype of your game (can be a _hello world_ program) with the tools you have chosen.
-1) _Continue._ Continue to build out your game incrementally, with each increment resulting in a runnable program.
+1) _Continue._ Continue to build out your game incrementally, with each increment resulting in a runnable program.  Make changes to your design documents as needed.
 
 ## Grade Calculation
 
