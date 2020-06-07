@@ -63,6 +63,7 @@ Progress report email deadlines are as follows.
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to repository in every email.
+* You should make revisions to your documentation to reflect changes that you or your team make. In your status reports, include descriptions of revisions to your documentation as well as development of your prototype.
 
 ## Academic Integrity
 
