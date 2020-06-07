@@ -16,8 +16,6 @@ Office hours        : by appointment
 
 You may complete course requirements working alone or in a team.  Teams are expected to build out a more developed prototype of a game.
 
-__individual path__
-
 1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work.
 1) _Design Doc._ Start a game design specification for a game you want to build.
 1) _UI Doc._ Write a document that provides a detailed design of the user interface for your game. If you have the expertise, create one or more prototypes of the user interface.
@@ -25,18 +23,6 @@ __individual path__
 1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools you would use.
 1) _Prototype._ Create a simple initial runnable prototype of your game with the tools you have chosen. This prototype can be a simple hello world program.
 1) _Continue._ Continue to refine your design documents and build out your game incrementally with each increment resulting in a runnable program.
-
-__team path__
-
-1) _Team._ Join a team whose goal is to produce a playable (but probably incomplete) video game.
-1) _Git._  Have your team create a remote git repository on a service such as [GitHub](https://github.com/) and use this for your project assets.  Include link to remote repo in all emails the team sends to me.
-1) _Design Doc._ Have your team write a simple game design specification for the game it plans to build.
-1) _Tools Doc._ Have your team write a document that provides an overview of the tools you will use to build your game.
-1) _Prototype._ Create a simple initial runnable prototype of your game with the tools you have chosen. This prototype can be a simple hello world program.
-1) _UI Doc._ Have your team create a runnable prototype of the game that implements the user interface.  Try to implement both a menu system and also an in-game interface (a heads up display).
-1) _AI Doc._ Have your team write a document that provides an explanation of how the AI works in the game. Extend your game prototype so that it illustrates at least part of the game AI.
-1) _Continue._ Continue to refine your design documents and build out your game incrementally with each increment resulting in a runnable program.
-
 
 ## Grade Calculation
 
@@ -52,6 +38,8 @@ __team path__
 
 Send me an email once per week that briefly describes your progress.
 _Include link to remote git repository._
+If you are in a team, describe what the team accomplished since your 
+last email report and what you did.
 Progress report email deadlines are as follows.
 
 | Email              |  Deadline  |
