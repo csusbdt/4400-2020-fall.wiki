@@ -14,7 +14,7 @@ Office hours        : by appointment
 
 ## Assignments
 
-You may complete course requirements in one of two paths.
+You may complete course requirements working alone or in a team.  Teams are expected to build out a more developed prototype of a game.
 
 __individual path__
 
