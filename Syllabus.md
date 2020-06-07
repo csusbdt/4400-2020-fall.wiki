@@ -16,8 +16,8 @@ Office hours        : by appointment
 
 You may complete assignments working alone or in a team.  However, everyone needs to submit individual weekly progress reports, whether alone or in a team.
 
-1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work.
-1) _Design Doc._ Start a game design specification for a game you want to build.
+1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. _If you are in a team, then use a single team git repository for all team members; do not create a separate individual repository for yourself._
+1) _Design Doc._ Start a game design specification for a game you or your team wants to build.
 1) _UI Doc._ Write a document that provides a detailed design of the user interface for your game. If you have the expertise, create one or more prototypes of the user interface.
 1) _AI Doc._ Write a document that provides a detailed explanation of how the AI works in your game. If you have the expertise, create one or more prototypes to illustrate the AI.
 1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools you would use.
