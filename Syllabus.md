@@ -14,7 +14,7 @@ Office hours        : by appointment
 
 ## Assignments
 
-You may complete course requirements working alone or in a team.  Teams are expected to build out a more developed prototype of a game.
+You may complete course requirements working alone or in a team.
 
 1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work.
 1) _Design Doc._ Start a game design specification for a game you want to build.
