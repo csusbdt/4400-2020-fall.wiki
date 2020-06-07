@@ -42,23 +42,23 @@ If you are in a team, describe what the team accomplished since your
 last email report and what you did.
 Progress report email deadlines are as follows.
 
-| Email              |  Deadline  |
-|--------------------|------------|
-| Progress Report 1  |    Aug 31  |
-| Progress Report 2  |    Sep  7  |
-| Progress Report 3  |    Sep 14  |
-| Progress Report 4  |    Sep 21  |
-| Progress Report 5  |    Sep 28  |
-| Progress Report 6  |    Oct  5  |
-| Progress Report 7  |    Oct 12  |
-| Progress Report 8  |    Oct 19  |
-| Progress Report 9  |    Oct 26  |
-| Progress Report 10 |    Nov  2  |
-| Progress Report 11 |    Nov  9  |
-| Progress Report 12 |    Nov 16  |
-| Progress Report 13 |    Nov 23  |
-| Progress Report 14 |    Nov 30  |
-| Progress Report 15 |    Dec  7  |
+| Email              |  Deadline  | Assignment |
+|--------------------|------------|------------|
+| Progress Report 1  |   Aug 31   | git repo   |
+| Progress Report 2  |   Sep  7   | design doc |
+| Progress Report 3  |   Sep 14   | ui doc     |
+| Progress Report 4  |   Sep 21   | ai doc     |
+| Progress Report 5  |   Sep 28   | tools doc  |
+| Progress Report 6  |   Oct  5   | prototype  |
+| Progress Report 7  |   Oct 12   | continue   |
+| Progress Report 8  |   Oct 19   | continue   |
+| Progress Report 9  |   Oct 26   | continue   |
+| Progress Report 10 |   Nov  2   | continue   |
+| Progress Report 11 |   Nov  9   | continue   |
+| Progress Report 12 |   Nov 16   | continue   |
+| Progress Report 13 |   Nov 23   | continue   |
+| Progress Report 14 |   Nov 30   | continue   |
+| Progress Report 15 |   Dec  7   | continue   |
 
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
