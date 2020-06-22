@@ -28,10 +28,12 @@ You may complete assignments working alone or in a team.  However, everyone need
 
 |        Criteria          | Letter Grade |
 |--------------------------|:------------:|
-| repo and design doc      | D            |
-| UI and AI docs           | C            |
-| Tools doc                | B            |
-| Runnable prototype       | A            |
+| design doc*              | D            |
+| UI and AI docs*          | C            |
+| Tools doc*               | B            |
+| Runnable prototype*      | A            |
+
+* must be submitted through git repository
 
 ## Progress Reports
 
