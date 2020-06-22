@@ -52,8 +52,8 @@ Progress report email deadlines are as follows.
 | Progress Report 4  |   Oct 12   | ai doc            |
 | Progress Report 5  |   Oct 26   | tools doc         |
 | Progress Report 6  |   Nov  9   | initial prototype |
-| Progress Report 7  |   Nov 23   | refine prototype  |
-| Progress Report 8  |   Dec  7   | refine prototype  |
+| Progress Report 7  |   Nov 23   | develop prototype |
+| Progress Report 8  |   Dec  7   | develop prototype |
 
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
