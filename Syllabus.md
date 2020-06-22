@@ -33,7 +33,7 @@ You may complete assignments working alone or in a team.  However, everyone need
 | Tools doc*               | B            |
 | Runnable prototype*      | A            |
 
-* must be submitted through git repository
+\* must be submitted through git repository
 
 ## Progress Reports
 
