@@ -28,8 +28,7 @@ You may complete assignments working alone or in a team.  However, everyone need
 
 |        Criteria          | Letter Grade |
 |--------------------------|:------------:|
-| no repo with docs        | F            |
-| design doc               | D            |
+| repo and design doc      | D            |
 | UI and AI docs           | C            |
 | Tools doc                | B            |
 | Runnable prototype       | A            |
