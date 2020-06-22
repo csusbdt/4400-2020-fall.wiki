@@ -14,7 +14,7 @@ Office hours        : by appointment
 
 ## Assignments
 
-You may complete assignments working alone or in a team.  However, everyone needs to submit individual weekly progress reports, whether alone or in a team.
+You may complete assignments working alone or in a team.  However, everyone needs to submit individual progress reports by their deadlines.
 
 1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. _If you are in a team, then use a single team git repository for all team members; do not create a separate individual repository for yourself._
 1) _Design Doc._ Start a game design specification for a game you or your team wants to build.
@@ -37,29 +37,22 @@ You may complete assignments working alone or in a team.  However, everyone need
 
 ## Progress Reports
 
-Send me an email once per week that briefly describes your progress.
-_Include link to remote git repository._
+Send me an email prior to each deadline that briefly describes your progress
+and includes a link to your remote git repository.
 If you are in a team, describe what the team accomplished since your 
-last email report and what you did.
+last email report and _describe what you did as part of the team._
 Progress report email deadlines are as follows.
 
 |  Email             |  Deadline  |    Assignment     |
 |--------------------|------------|-------------------|
 | Progress Report 1  |   Aug 31   | git repo          |
-| Progress Report 2  |   Sep  7   | design doc        |
-| Progress Report 3  |   Sep 14   | ui doc            |
-| Progress Report 4  |   Sep 21   | ai doc            |
-| Progress Report 5  |   Sep 28   | tools doc         |
-| Progress Report 6  |   Oct  5   | initial prototype |
-| Progress Report 7  |   Oct 12   | refine prototype  |
-| Progress Report 8  |   Oct 19   | refine prototype  |
-| Progress Report 9  |   Oct 26   | refine prototype  |
-| Progress Report 10 |   Nov  2   | refine prototype  |
-| Progress Report 11 |   Nov  9   | refine prototype  |
-| Progress Report 12 |   Nov 16   | refine prototype  |
-| Progress Report 13 |   Nov 23   | refine prototype  |
-| Progress Report 14 |   Nov 30   | refine prototype  |
-| Progress Report 15 |   Dec  7   | refine prototype  |
+| Progress Report 2  |   Sep 14   | design doc        |
+| Progress Report 3  |   Sep 28   | ui doc            |
+| Progress Report 4  |   Oct 12   | ai doc            |
+| Progress Report 5  |   Oct 26   | tools doc         |
+| Progress Report 6  |   Nov  9   | initial prototype |
+| Progress Report 7  |   Nov 23   | refine prototype  |
+| Progress Report 8  |   Dec  7   | refine prototype  |
 
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
