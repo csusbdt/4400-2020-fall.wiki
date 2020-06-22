@@ -39,6 +39,7 @@ You may complete assignments working alone or in a team.  However, everyone need
 
 Send me an email prior to each deadline that briefly describes your progress
 and includes a link to your remote git repository.
+You must submit your own progress report even if you are working in a team.
 If you are in a team, describe what the team accomplished since your 
 last email report and _describe what you did as part of the team._
 Progress report email deadlines are as follows.
