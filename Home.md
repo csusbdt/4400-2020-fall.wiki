@@ -1,3 +1,3 @@
 [[Syllabus]]
 
-[Discord Server](https://discord.gg/3qsrrK)
+[Discord Server](https://discord.gg/ZmPyjj5)
