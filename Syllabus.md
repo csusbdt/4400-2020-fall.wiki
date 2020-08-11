@@ -4,8 +4,11 @@ Quarter             : Fall 2020
 Prerequisites       : CSE 2020
 Instructor          : "David Turner" <dturner@csusb.edu>
 Office hours        : by appointment
-Discord server      : https://discord.gg/3qsrrK
+Discord server      : https://discord.gg/ZmPyjj5
 ~~~
+
+[Click here to jump to Discord Server](https://discord.gg/ZmPyjj5)
+
 
 ## Learning Objectives
 
