@@ -7,7 +7,7 @@ Office hours        : by appointment
 Discord server      : https://discord.gg/ZmPyjj5
 ~~~
 
-[Click here to jump to Discord Server](https://discord.gg/ZmPyjj5)
+[Click here to join Discord Server](https://discord.gg/ZmPyjj5)
 
 
 ## Learning Objectives
