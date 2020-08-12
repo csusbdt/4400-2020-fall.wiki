@@ -17,13 +17,13 @@ Discord server      : https://discord.gg/ZmPyjj5
 
 ## Assignments
 
-You may complete assignments working alone or in a team.  However, everyone needs to submit individual progress reports by their deadlines.
+Assignments are completed as a team.  Teams can be comprised of any number of members from one to some number that is not unreasonably big.
 
-1) _Git._  Create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Include link to remote repo in all emails you send to me.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. _If you are in a team, then use a single team git repository for all team members; do not create a separate individual repository for yourself._
+1) _Git._  Each team should create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work.
 1) _Design Doc._ Start a game design specification for a game you or your team wants to build.
-1) _UI Doc._ Write a document that provides a detailed design of the user interface for your game. If you have the expertise, create one or more prototypes of the user interface.
-1) _AI Doc._ Write a document that provides a detailed explanation of how the AI works in your game. If you have the expertise, create one or more prototypes to illustrate the AI.
-1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools you would use.
+1) _UI Doc._ Write a document that provides a detailed design of the user interface for your game. If the team has the expertise, create one or more prototypes of the user interface.
+1) _AI Doc._ Write a document that provides a detailed explanation of how the AI works in your game. If the team has the expertise, create one or more prototypes to illustrate the AI.
+1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools your team would use.
 1) _Prototype._ Create a simple initial runnable prototype of your game with the tools you have chosen. This prototype can be a simple hello world program.
 1) _Continue._ Continue to refine your design documents and build out your game incrementally with each increment resulting in a runnable program.
 
@@ -40,11 +40,10 @@ You may complete assignments working alone or in a team.  However, everyone need
 
 ## Progress Reports
 
-Send me an email prior to each deadline that briefly describes your progress
-and includes a link to your remote git repository.
-You must submit your own progress report even if you are working in a team.
-If you are in a team, describe what the team accomplished since your 
-last email report and _describe what you did as part of the team._
+Have a designated team member send me an email prior to each deadline that briefly describes your progress
+and includes a link to your team's remote git repository.
+Include the names of all team members and a summary of what each member accomplished since your 
+last email report.
 Progress report email deadlines are as follows.
 
 |  Email             |  Deadline  |    Assignment     |
@@ -61,20 +60,8 @@ Progress report email deadlines are as follows.
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to repository in every email.
-* You should make revisions to your documentation to reflect changes that you or your team make. In your status reports, include descriptions of revisions to your documentation as well as development of your prototype.
-
-## Academic Integrity
-
-Misrepresentation of your work will lead to a failing grade.
-Do not report work that you did not do.
-You can include code written from others in your work,
-but make sure that you label it as such.
-
-Including code from others is standard practice in software engineering 
-(when allowed by the creator), so you don't need to avoid this.
-But do not try to give the impression that you wrote code that you
-simply copied.
-State your sources.
+* You should make revisions to your documentation to reflect changes that your team has made. In your status reports, include descriptions of revisions to your documentation as well as a description of developments of your prototype.
+* Include the names of all team members and a brief description of what they accomplished since the last report.
 
 ## Students with Disabilities
 
