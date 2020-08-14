@@ -5,6 +5,7 @@ Prerequisites       : CSE 2020
 Instructor          : "David Turner" <dturner@csusb.edu>
 Office hours        : message me over Discord if you have personal questions
 Discord server      : https://discord.gg/ZmPyjj5
+Lectures            : Monday/Wednesday 4:00 to 5:15
 ~~~
 
 ## Learning Objectives
