@@ -3,45 +3,38 @@ Course              : CSE 4400 Game Design
 Quarter             : Fall 2020
 Prerequisites       : CSE 2020
 Instructor          : "David Turner" <dturner@csusb.edu>
-Office hours        : by appointment
+Office hours        : message me over Discord if you have personal questions
 Discord server      : https://discord.gg/ZmPyjj5
 ~~~
-
-[Click here to join Discord Server](https://discord.gg/ZmPyjj5)
-
 
 ## Learning Objectives
 
 * Develop game design skills and knowledge.
 * Improve research and programming skills.
 
-## Assignments
+# Course Format
 
-Assignments are completed as a team.  Teams can be comprised of any number of members from one to some number that is not unreasonably big.
+Except for progress reports, all communication in the course will be conducted over Discord.
+[Click here to join the CSE 4400 Discord Server](https://discord.gg/ZmPyjj5)
 
-1) _Git._  Each team should create a remote git repository on a service such as [GitHub](https://github.com/) and use this for remainder of the course.  Maintain docs, research notes and code for this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work.
-1) _Design Doc._ Start a game design specification for a game you or your team wants to build.
-1) _UI Doc._ Write a document that provides a detailed design of the user interface for your game. If the team has the expertise, create one or more prototypes of the user interface.
-1) _AI Doc._ Write a document that provides a detailed explanation of how the AI works in your game. If the team has the expertise, create one or more prototypes to illustrate the AI.
-1) _Tools Doc._ Write a document that provides an overview of choices for tools to build your game.  Include tentative conclusions about what tools your team would use.
-1) _Prototype._ Create a simple initial runnable prototype of your game with the tools you have chosen. This prototype can be a simple hello world program.
-1) _Continue._ Continue to refine your design documents and build out your game incrementally with each increment resulting in a runnable program.
+There is only one assignment in this course and that is to work within a team to design a game and create a runnable prototype of it. Teams can be comprised of any number of members from one to some number that is not unreasonably big.
+
+Teams will manage themselves. Team members can separate to form a new team or join a different team during the semester.  Keep me informed of these changes.
 
 ## Grade Calculation
 
-|        Criteria          | Letter Grade |
-|--------------------------|:------------:|
-| design doc*              | D            |
-| UI and AI docs*          | C            |
-| Tools doc*               | B            |
-| Runnable prototype*      | A            |
+I will determine a grade for each student based on their contributions to the overall success of their team's game development project.  Here are some criteria that I will use when evaluating your work.
 
-\* must be submitted through git repository
+1) Has the team set up a functional system of collaboration? Can team members easily share project assets such as art, music and source code?
+1) Has the team created, developed and relied on documentation of the game design and all aspects of the game that are needed to be described in writing for team members to succeed in their roles?
+1) Did the team produce a sequence of runnable prototypes of their game over the semester?  Did they start with a simple prototype and add to it incrementally for frequent testing and feedback?
+1) Did the team submit all required progress reports?  (No late submission will be accepted.)
+1) Did team members overcome difficulties and have a good time working together?
 
 ## Progress Reports
 
 Have a designated team member send me an email prior to each deadline that briefly describes your progress
-and includes a link to your team's remote git repository.
+and includes a link to your team's documentation.
 Include the names of all team members and a summary of what each member accomplished since your 
 last email report.
 Progress report email deadlines are as follows.
