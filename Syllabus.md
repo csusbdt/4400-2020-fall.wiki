@@ -17,7 +17,7 @@ Discord server      : https://discord.gg/ZmPyjj5
 Except for progress reports, all communication in the course will be conducted over Discord.
 [Click here to join the CSE 4400 Discord Server](https://discord.gg/ZmPyjj5)
 
-There is only one assignment in this course and that is to work within a team to design a game and create a runnable prototype of it. Teams can be comprised of any number of members from one to some number that is not unreasonably big.
+There is only one assignment in this course and that is to work within a team to design a game and create a runnable prototype of it. Teams can be comprised of any number of members.  You can work along in a team of one or work in a large team of many or somewhere in between.
 
 Teams will manage themselves. Team members can separate to form a new team or join a different team during the semester.  Keep me informed of these changes.
 
@@ -39,21 +39,22 @@ Include the names of all team members and a summary of what each member accompli
 last email report.
 Progress report email deadlines are as follows.
 
-|  Email             |  Deadline  |    Assignment     |
-|--------------------|------------|-------------------|
-| Progress Report 1  |   Aug 31   | git repo          |
-| Progress Report 2  |   Sep 14   | design doc        |
-| Progress Report 3  |   Sep 28   | ui doc            |
-| Progress Report 4  |   Oct 12   | ai doc            |
-| Progress Report 5  |   Oct 26   | tools doc         |
-| Progress Report 6  |   Nov  9   | initial prototype |
-| Progress Report 7  |   Nov 23   | develop prototype |
-| Progress Report 8  |   Dec  7   | develop prototype |
+|  Email             |  Deadline  |
+|--------------------|------------|
+| Progress Report 1  |   Aug 31   |
+| Progress Report 2  |   Sep 14   |
+| Progress Report 3  |   Sep 28   |
+| Progress Report 4  |   Oct 12   |
+| Progress Report 5  |   Oct 26   |
+| Progress Report 6  |   Nov  9   |
+| Progress Report 7  |   Nov 23   |
+| Progress Report 8  |   Dec  7   |
 
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
-* Include link to repository in every email.
-* You should make revisions to your documentation to reflect changes that your team has made. In your status reports, include descriptions of revisions to your documentation as well as a description of developments of your prototype.
+* Include link to your game design documentation in every email.
+* You should make revisions to your documentation to reflect changes that your team has made. 
+* In your status reports, include descriptions of revisions to your documentation as well as a description of developments of your prototype.
 * Include the names of all team members and a brief description of what they accomplished since the last report.
 
 ## Students with Disabilities
