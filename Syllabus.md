@@ -26,7 +26,7 @@ Teams will manage themselves. Team members can separate to form a new team or jo
 I will determine a grade for each student based on their contributions to the overall success of their team's game development project.  Here are some criteria that I will use when evaluating your work.
 
 1) Has the team set up a functional system of collaboration? Can team members easily share project assets such as art, music and source code?
-1) Has the team created, developed and relied on documentation of the game design? How complete is the documentation?
+1) Has the team created, developed and relied on documentation of the game design? How complete is the documentation?  Did the team change the documentation promptly to reflect changes made to the game design during the semester?
 1) Has the team created and maintained written instructions of important procedures and specifications?  For example, resolution of art assets, format of sound files, procedures to configure a team member's development environment to build and run the prototypes.
 1) Did the team produce a sequence of runnable prototypes of their game over the semester?  Did they start with a simple prototype and add to it incrementally for frequent testing and feedback?
 1) Did the team submit all required progress reports?  (No late submissions will be accepted.)
@@ -54,9 +54,9 @@ Progress report email deadlines are as follows.
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to your game design documentation in every email.
-* You should make revisions to your documentation to reflect changes that your team has made. 
-* In your status reports, include descriptions of revisions to your documentation as well as a description of developments of your prototype.
-* Include the names of all team members and a brief description of what they accomplished since the last report.
+* Important: Make revisions to your documentation to reflect changes that your team has made. 
+* Include descriptions of revisions to your documentation as well as a description of developments of your prototype.
+* Include the names of all team members and a description of what they accomplished since the last report.
 
 ## Students with Disabilities
 
