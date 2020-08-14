@@ -20,7 +20,7 @@ Except for progress reports, all communication in the course will be conducted o
 
 There is only one assignment in this course and that is to work within a team to design a game and create a runnable prototype of it. Teams can be comprised of any number of members.  You can work alone in a team of one, or work in a large team of many, or somewhere in between.
 
-Teams will manage themselves. Team members can separate to form a new team or join a different team during the semester.  Keep me informed of these changes.
+Working in a team may be difficult, so try to do your best. If things don't pan out, you are welcome to leave your team.  Just be wary that everything will be on you.
 
 ## Grade Calculation
 
