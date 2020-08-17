@@ -43,14 +43,14 @@ Progress report email deadlines are as follows.
 
 |  Email             |  Deadline  |
 |--------------------|------------|
-| Progress Report 1  |   Aug 31   |
-| Progress Report 2  |   Sep 14   |
-| Progress Report 3  |   Sep 28   |
-| Progress Report 4  |   Oct 12   |
-| Progress Report 5  |   Oct 26   |
-| Progress Report 6  |   Nov  9   |
-| Progress Report 7  |   Nov 23   |
-| Progress Report 8  |   Dec  7   |
+| Progress Report 1  |   Sep  4   |
+| Progress Report 2  |   Sep 18   |
+| Progress Report 3  |   Oct  2   |
+| Progress Report 4  |   Oct 16   |
+| Progress Report 5  |   Oct 30   |
+| Progress Report 6  |   Nov 13   |
+| Progress Report 7  |   Nov 27   |
+| Progress Report 8  |   Dec 11   |
 
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
