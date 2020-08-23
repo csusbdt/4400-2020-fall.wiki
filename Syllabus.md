@@ -39,6 +39,7 @@ Have a designated team member send me an email prior to each deadline that brief
 and includes a link to your team's documentation.
 Include the names of all team members and a summary of what each member accomplished since your 
 last email report.
+When sending the email, CC all team members.
 Progress report email deadlines are as follows.
 
 |  Email             |  Deadline  |
@@ -55,9 +56,10 @@ Progress report email deadlines are as follows.
 * I will not accept late submissions of progress reports.
 * Submissions are done by email to dturner@csusb.edu.
 * Include link to your game design documentation in every email.
-* Important: Make revisions to your documentation to reflect changes that your team has made. 
+* _Important:_ Make revisions to your documentation to reflect changes that your team has made. 
 * Include descriptions of revisions to your documentation as well as a description of developments of your prototype.
 * Include the names of all team members and a description of what they accomplished since the last report.
+* You __must__ CC all team members when emailing your progress report to me.
 
 ## Students with Disabilities
 
