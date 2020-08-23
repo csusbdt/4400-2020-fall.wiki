@@ -59,7 +59,7 @@ Progress report email deadlines are as follows.
 * _Important:_ Make revisions to your documentation to reflect changes that your team has made. 
 * Include descriptions of revisions to your documentation as well as a description of developments of your prototype.
 * Include the names of all team members and a description of what they accomplished since the last report.
-* You __must__ CC all team members when emailing your progress report to me.
+* You __must__ CC all team members when emailing your progress reports to me.  If team members do not receive a CC'd email copy of the progress report, they __must__ inform me by email prior to the progress report deadline.  Team members should make sure their designated progress report submitter follows all requirements stated in this syllabus.
 
 ## Students with Disabilities
 
