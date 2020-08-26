@@ -30,7 +30,7 @@ I will determine a grade for each student based on their contributions to the ov
 1) Has the team created, developed and relied on documentation of the game design? How complete is the documentation?  Did the team change the documentation promptly to reflect changes made to the game design during the semester?
 1) Has the team created and maintained written instructions of important procedures and specifications?  For example, resolution of art assets, format of sound files, procedures to configure a team member's development environment to build and run the prototypes.
 1) Did the team produce a sequence of runnable prototypes of their game over the semester?  Did they start with a simple prototype and add to it incrementally for frequent testing and feedback?
-1) Did the team submit all required progress reports?  (No late submissions will be accepted.)
+1) Did the team submit all required progress reports?  (Late submissions will not be accepted.)
 1) And last but not least, did team members overcome difficulties and have a good time working together? 
 
 ## Progress Reports
